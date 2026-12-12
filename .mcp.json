@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rewuu": {
+      "type": "http",
+      "url": "https://rewuu.com/mcp"
+    }
+  }
+}

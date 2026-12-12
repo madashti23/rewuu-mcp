@@ -1,0 +1,30 @@
+{
+  "name": "rewuu",
+  "displayName": "Rewuu",
+  "version": "1.0.0",
+  "description": "AI customer feedback software that asks follow-up questions. Make forms, read original conversations, and send events that can start one.",
+  "author": {
+    "name": "Rewuu",
+    "email": "hello@rewuu.com"
+  },
+  "publisher": "Rewuu",
+  "homepage": "https://rewuu.com/integrations/mcp",
+  "repository": "https://github.com/madashti23/rewuu-mcp",
+  "license": "MIT",
+  "logo": "./assets/logo.png",
+  "keywords": [
+    "mcp",
+    "customer-feedback",
+    "forms",
+    "follow-up-questions",
+    "oauth"
+  ],
+  "category": "business-operations",
+  "tags": [
+    "mcp",
+    "customer-feedback",
+    "forms"
+  ],
+  "skills": "./skills/rewuu-feedback/SKILL.md",
+  "mcpServers": "./mcp.json"
+}

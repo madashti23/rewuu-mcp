@@ -1,0 +1,46 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rewuu",
+  "version": "1.0.0",
+  "description": "Rewuu Feedback Forms is AI customer feedback software for businesses. Create forms, read original conversations, add rules and send events to request feedback.",
+  "author": {
+    "name": "Rewuu",
+    "email": "hello@rewuu.com",
+    "url": "https://rewuu.com"
+  },
+  "homepage": "https://rewuu.com",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Rewuu",
+        "shortDescription": "AI customer feedback software",
+        "developerName": "Rewuu",
+        "longDescription": "Rewuu Feedback Forms is AI customer feedback software for businesses. Set a purpose, add rules if you need them, and share one link. The form asks follow-up questions based on what each customer writes. Read the original conversations in your Rewuu inbox.\n\nWith Rewuu in ChatGPT, ask for a feedback form and get its link to share, find your forms, or read what customers said in their own words. ChatGPT can make forms and read conversations. You can inspect rule sets and allow ChatGPT to add a rule. With separate permission, it can send an event and return a conversation link for you to deliver if the form’s rules allow it. It can't change or delete forms, conversations or rules you wrote, and it doesn't get the details customers chose to share beside their answers.",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Make a feedback form and give its link to share",
+          "Find your forms, their links and whether each is collecting",
+          "Read the conversations customers had, in their own words",
+          "Find rule sets, read their rules or add a rule when you allow it",
+          "Send an event and get a feedback link when the form’s rules allow it"
+        ],
+        "websiteURL": "https://rewuu.com",
+        "supportURL": "https://rewuu.com/docs/connecting-an-ai-assistant",
+        "privacyPolicyURL": "https://rewuu.com/privacy",
+        "termsOfServiceURL": "https://rewuu.com/terms",
+        "defaultPrompt": [
+          "Make a feedback form called Weekend brunch to learn how guests found our new brunch menu, and give me its link.",
+          "What did customers say in their conversations this week?",
+          "Which of my forms are collecting, and what are their links?"
+        ],
+        "brandColor": "#111111",
+        "brandColorDark": "#F5F4F1",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "publication": {
+        "release_notes": "Create and find feedback forms, read conversations, manage rules and request a feedback link from a business event."
+      }
+    }
+  }
+}

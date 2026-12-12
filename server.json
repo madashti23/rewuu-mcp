@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rewuu/mcp",
+  "title": "Rewuu",
+  "description": "Create feedback forms, read conversations, manage rules and send events to request a feedback link.",
+  "version": "1.0.0",
+  "websiteUrl": "https://rewuu.com/integrations/mcp",
+  "icons": [
+    { "src": "https://rewuu.com/android-chrome-512x512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://rewuu.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "tools": ["create_form", "list_forms", "get_form", "list_rule_sets", "list_conversations", "get_conversation", "add_rule", "get_rule_set", "send_event"]
+    }
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://rewuu.com/mcp" }
+  ]
+}
