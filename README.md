@@ -88,12 +88,15 @@ withdrew is not returned.
 ## Files
 
 - `plugin.json` — Agent Plugins 1.0.0 manifest.
+- `.claude-plugin/plugin.json` — Claude Code plugin manifest.
 - `.cursor-plugin/plugin.json` — Cursor plugin manifest.
+- `gemini-extension.json` — Gemini CLI and Antigravity extension manifest.
 - `mcp.json` — Agent Plugins MCP configuration.
 - `.mcp.json` — project MCP configuration for Claude Code.
 - `server.json` — the official MCP Registry entry for `com.rewuu/mcp` 1.0.0.
 - `skills/rewuu-feedback/SKILL.md` — skill instructions.
 - `assets/logo.png` — the Rewuu mark.
+- `assets/logo-400.png` — 400×400 opaque logo for marketplaces.
 
 ## Registry and directory
 

@@ -1,0 +1,14 @@
+{
+  "name": "rewuu",
+  "version": "1.0.0",
+  "description": "Rewuu Feedback Forms is AI customer feedback software that asks follow-up questions. Create forms, read original conversations, inspect or add rules, and send events.",
+  "author": {
+    "name": "Rewuu",
+    "email": "hello@rewuu.com",
+    "url": "https://rewuu.com"
+  },
+  "homepage": "https://rewuu.com/integrations/mcp",
+  "repository": "https://github.com/madashti23/rewuu-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "customer-feedback", "forms", "follow-up-questions", "oauth"]
+}

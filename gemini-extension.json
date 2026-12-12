@@ -1,0 +1,11 @@
+{
+  "name": "rewuu",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI and Antigravity to Rewuu Feedback Forms — create forms, read original customer conversations, manage rules, and send events over OAuth 2.1.",
+  "mcpServers": {
+    "rewuu": {
+      "description": "Rewuu Feedback Forms remote MCP server (OAuth 2.1)",
+      "httpUrl": "https://rewuu.com/mcp"
+    }
+  }
+}
